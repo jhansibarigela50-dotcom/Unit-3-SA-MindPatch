@@ -37,11 +37,6 @@ While no live ML model is coded, MindPatch's adaptive planner logic is mapped vi
 - **5-Day Adaptation:** Shifts break duration and nudge timing based on whether users complete or snooze suggestions (e.g., adjusting from 20-min evening resets to 10-min walks or evening gratitude prompts).
 - **Future Integrations:** Journal sentiment analysis, wearable sleep/stress sync, and calendar integration.
 
-## Testing, Reflection & Iterations
-Usability testing was conducted with **[2–3]** peers using structured Google Forms feedback.
-- **Iteration 1 (Mood Logger):** Added clear text labels beneath emojis (*Overwhelmed, Tired, Okay, Good, Calm*) to reduce hesitation.
-- **Iteration 2 (AI Nudge Controls):** Added *Snooze 15 min* and *Swap Activity* options alongside *Accept* so nudges feel supportive rather than intrusive.
-
 ## Screenshots & Demo Walkthrough
 - **Home / Dashboard:** <img width="412" height="886" alt="image" src="https://github.com/user-attachments/assets/0ea5b8f8-2986-44b6-a489-4d042abbdf51" />
 
