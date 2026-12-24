@@ -7,9 +7,6 @@
 ## Project Overview & Purpose
 **MindPatch** is an AI-assisted digital wellness and detox planner app prototype designed for students and young adults experiencing digital fatigue, academic burnout, and screen-time stress. Built with a calm, minimalist interface (soft lavender, crisp white, and pastel blue), MindPatch gently nudges users toward balanced routines, emotional self-awareness, and healthier technology habits.
 
-### Prototype: https://canva.link/ayc0i74qgw6rzcq
-### Wireframes: https://thumb-body-21361243.figma.site/
-
 ## Research Findings & Behavioral Grounding
 - **Digital Fatigue & Youth Mental Health:** Excessive screen time and constant notifications contribute to stress, sleep disruption, and cognitive overload among students.
 - **Competitive App Review:** Reviewed existing wellness apps such as *Headspace*, *Forest*, and *Reflectly* to combine guided mindfulness, habit consistency, and low-friction journaling without overwhelming the user.
@@ -57,8 +54,8 @@ Usability testing was conducted with **[2–3]** peers using structured Google F
 - **Gratitude Journal & Habits:** <img width="408" height="880" alt="image" src="https://github.com/user-attachments/assets/217ded5a-bd4f-407b-b00e-63038edafe3f" />
 
 ## Prototype & Project Links
-- **Figma Prototype:* (https://thumb-body-21361243.figma.site/)
-- **Canva Prototype (Optional):** //canva.link/ayc0i74qgw6rzcq
+- **Figma Prototype:** (https://thumb-body-21361243.figma.site/)
+- **Canva Prototype:** [//canva.link/ayc0i74qgw6rzcq](https://canva.link/ayc0i74qgw6rzcq)
 - **AI Logic Flowchart / Simulation Log:** (https://docs.google.com/spreadsheets/d/1MsHSDEH910KUGJxD8p-1K6oxVVvq2uflwwEKYvGGmss/edit?usp=sharing)
 
 ## Student Information
