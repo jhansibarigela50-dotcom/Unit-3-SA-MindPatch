@@ -46,22 +46,24 @@ Usability testing was conducted with **[2–3]** peers using structured Google F
 - **Iteration 2 (AI Nudge Controls):** Added *Snooze 15 min* and *Swap Activity* options alongside *Accept* so nudges feel supportive rather than intrusive.
 
 ## Screenshots & Demo Walkthrough
-- **Home / Dashboard:** ![Home Screen](screenshots/home.png)
-- **Mood Logger:** ![Mood Logger](screenshots/mood-logger.png)
-- **Screen-Time Dashboard:** ![Screen-Time Dashboard](screenshots/screen-time.png)
-- **AI Detox Planner:** ![AI Detox Planner](screenshots/ai-planner.png)
-- **Gratitude Journal & Habits:** ![Journal and Habits](screenshots/journal-habits.png)
-- **Before & After Iteration:** ![Iteration Comparison](screenshots/iteration.png)
+- **Home / Dashboard:** <img width="412" height="886" alt="image" src="https://github.com/user-attachments/assets/0ea5b8f8-2986-44b6-a489-4d042abbdf51" />
+
+- **Mood Logger:** <img width="406" height="878" alt="image" src="https://github.com/user-attachments/assets/21546354-b57d-4d2f-8452-3f6a3a15745e" />
+
+- **Screen-Time Dashboard:** <img width="410" height="886" alt="image" src="https://github.com/user-attachments/assets/8deef8c7-8b24-4579-9344-a29211ba9efc" />
+
+- **AI Detox Planner:** <img width="410" height="882" alt="image" src="https://github.com/user-attachments/assets/1a99cf5b-f4b2-40d5-90d4-bc50bc274f69" />
+
+- **Gratitude Journal & Habits:** <img width="408" height="880" alt="image" src="https://github.com/user-attachments/assets/217ded5a-bd4f-407b-b00e-63038edafe3f" />
 
 ## Prototype & Project Links
-- **Figma Prototype:** [Paste your Figma prototype URL here]
-- **Canva Prototype (Optional):** [Paste your Canva prototype URL here]
-- **AI Logic Flowchart / Simulation Log:** [Link to Draw.io / Google Sheets or file in repo]
-- **GitHub Repository:** `https://github.com/[YourUsername]/IADAI%20203([Student_id])-[studentname]`
+- **Figma Prototype:* (https://thumb-body-21361243.figma.site/)
+- **Canva Prototype (Optional):** //canva.link/ayc0i74qgw6rzcq
+- **AI Logic Flowchart / Simulation Log:** (https://docs.google.com/spreadsheets/d/1MsHSDEH910KUGJxD8p-1K6oxVVvq2uflwwEKYvGGmss/edit?usp=sharing)
 
 ## Student Information
-- **Name:** [Your Full Name]
-- **Candidate Registration Number:** [Your Student ID]
+- **Name:** Jhansi Barigela
+- **Candidate Registration Number:** 1000480
 - **CRS Name:** Artificial Intelligence
 - **Course Name:** Critical and Creative Thinking
-- **School Name:** [Your School Name]
+- **School Name:** Birla Open Minds International School, Kollur
